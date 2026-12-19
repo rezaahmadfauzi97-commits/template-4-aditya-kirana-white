@@ -29,18 +29,19 @@ a[href^="tel"]{color:#8A6D3B !important;text-decoration:none !important;-webkit-
 .cover-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:0;background:#F7F3EC;opacity:0;transition:opacity 1.2s ease}
 .cover-video.ready{opacity:1}
 .cover-overlay{position:absolute;inset:0;z-index:1;background:rgba(247,243,236,.18)}
-.cover-frame{position:relative;z-index:2;width:calc(100% - 36px);height:min(84svh,720px);border-radius:28px;overflow:hidden;border:1px solid rgba(185,151,91,.65);box-shadow:0 24px 60px rgba(59,51,42,.30)}
-.cover-frame>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 18%}
-.cover-frame::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(255,255,255,0) 38%,rgba(247,243,236,.55) 62%,rgba(247,243,236,.96) 82%,rgba(247,243,236,.98) 100%)}
-.cover-isi{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:0 18px 18px;text-align:center}
-.cover-isi .monogram{width:54px;height:54px;font-size:16px;margin-bottom:8px}
+.cover-frame{position:relative;z-index:2;width:calc(100% - 36px);height:min(84svh,720px);border-radius:28px;overflow:hidden;border:1px solid rgba(185,151,91,.65);box-shadow:0 24px 60px rgba(59,51,42,.30);background:linear-gradient(160deg,#FFFFFF,#F1E8D8)}
+.cover-frame>img{position:absolute;inset:14px 14px auto 14px;width:calc(100% - 28px);height:50%;border-radius:18px;object-fit:cover;object-position:center 16%}
+.amplop-kantong{position:absolute;left:0;right:0;bottom:0;height:54%;z-index:2;background:linear-gradient(165deg,#FBF7EE 0%,#F3EAD9 55%,#EADFC8 100%);clip-path:polygon(0 16%,50% 0,100% 16%,100% 100%,0 100%)}
+.amplop-kantong::before{content:'';position:absolute;inset:0;background:linear-gradient(to bottom right,transparent 49.6%,rgba(185,151,91,.35) 50%,transparent 50.4%),linear-gradient(to bottom left,transparent 49.6%,rgba(185,151,91,.35) 50%,transparent 50.4%);opacity:.55}
+.segel{position:absolute;left:calc(50% - 30px);top:calc(46% - 30px);z-index:3;width:60px;height:60px;border-radius:100px;background:radial-gradient(circle at 35% 30%,#D9BE8C,#B9975B 55%,#8A6D3B);border:2px solid rgba(255,255,255,.65);box-shadow:0 10px 24px rgba(59,51,42,.35),inset 0 0 0 4px rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:16px;letter-spacing:1px;color:#FFF8EA}
+.cover-isi{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:52px 18px 16px;text-align:center}
 .cover-isi .top{font-size:9px;letter-spacing:3px;color:#6B5D4F}
-.cover-isi h1{font-family:'Pinyon Script',cursive;font-size:44px;line-height:1.05;font-weight:400;color:#3B332A;margin:4px 0 2px}
+.cover-isi h1{font-family:'Pinyon Script',cursive;font-size:40px;line-height:1.05;font-weight:400;color:#3B332A;margin:4px 0 2px}
 .cover-isi .date{font-size:9px;letter-spacing:2px;color:#6B5D4F}
-.cover-card{background:rgba(255,255,255,.72);backdrop-filter:blur(8px);border:1px solid rgba(185,151,91,.45);border-radius:14px;padding:10px;margin-top:12px}
+.cover-card{background:rgba(255,255,255,.72);backdrop-filter:blur(8px);border:1px solid rgba(185,151,91,.45);border-radius:14px;padding:8px;margin-top:10px}
 .cover-card b{font-size:16px;color:#3B332A}
-.cover-card p{font-size:11px;line-height:1.6;color:#6B5D4F;margin-top:6px}
-.cover-btn{background:#3B332A;color:#fff;border:none;border-radius:100px;padding:12px 28px;font-weight:700;font-size:13px;margin-top:10px;cursor:pointer;width:100%}
+.cover-card p{font-size:10px;line-height:1.6;color:#6B5D4F;margin-top:4px}
+.cover-btn{background:#3B332A;color:#fff;border:none;border-radius:100px;padding:11px 28px;font-weight:700;font-size:13px;margin-top:8px;cursor:pointer;width:100%}
 .main-bg{position:fixed;inset:0;left:50%;transform:translateX(-50%);width:100%;max-width:430px;height:100dvh;z-index:0;overflow:hidden;background:#F7F3EC}
 .main-bg video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;background:#F7F3EC;opacity:0;transition:opacity 1.2s ease}
 .main-bg video.ready{opacity:1}
@@ -129,8 +130,9 @@ input,select,textarea{width:100%;background:rgba(255,255,255,.85);border:1px sol
 <div class="cover-overlay"></div>
 <div class="cover-frame anim-zoom d1">
 <img src="cover-white.jpg">
+<div class="amplop-kantong"></div>
+<div class="segel anim-zoom d2">A & K</div>
 <div class="cover-isi">
-<div class="monogram anim-zoom d2">A & K</div>
 <p class="top anim-down d2">THE WEDDING OF</p>
 <h1 class="anim-up d3 float-slow">Aditya & Kirana</h1>
 <p class="date anim-fade d3">SABTU, 18 SEPTEMBER 2027</p>
