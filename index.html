@@ -24,19 +24,23 @@ img,video{max-width:100%}
 .btn-gold{display:inline-block;background:#3B332A;color:#fff;padding:11px 28px;border-radius:100px;text-decoration:none;font-weight:700;font-size:12px;letter-spacing:1px}
 .btn-outline{display:inline-block;background:rgba(255,255,255,.7);color:#3B332A;padding:10px 26px;border-radius:100px;text-decoration:none;font-weight:700;font-size:12px;letter-spacing:1px;border:1px solid #B9975B}
 a[href^="tel"]{color:#8A6D3B !important;text-decoration:none !important;-webkit-text-fill-color:#8A6D3B}
-#cover{position:fixed;inset:0;left:50%;transform:translateX(-50%);width:100%;max-width:430px;z-index:1000;overflow:hidden;display:flex;align-items:flex-end;justify-content:center;padding:0 0 36px;transition:transform 1.8s cubic-bezier(.22,1,.36,1),opacity 1.8s ease;background:#F7F3EC}
+#cover{position:fixed;inset:0;left:50%;transform:translateX(-50%);width:100%;max-width:430px;z-index:1000;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:18px 0;transition:transform 1.8s cubic-bezier(.22,1,.36,1),opacity 1.8s ease;background:#F7F3EC}
 #cover.hide{transform:translateX(-50%) translateY(-100%);opacity:0;pointer-events:none}
 .cover-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:0;background:#F7F3EC;opacity:0;transition:opacity 1.2s ease}
 .cover-video.ready{opacity:1}
-.cover-overlay{position:absolute;inset:0;z-index:1;background:linear-gradient(to bottom,rgba(255,255,255,.05) 0%,rgba(255,255,255,.05) 35%,rgba(247,243,236,.78) 72%,rgba(247,243,236,.97) 100%)}
-.cover-content{position:relative;z-index:2;text-align:center;width:100%;padding:0 24px 10px}
-.cover-content .top{font-size:10px;letter-spacing:3px;color:#6B5D4F}
-.cover-content h1{font-family:'Pinyon Script',cursive;font-size:54px;line-height:1.05;font-weight:400;margin:8px 0 4px;color:#3B332A}
-.cover-content .date{font-size:10px;letter-spacing:2px;color:#6B5D4F}
-.cover-card{background:rgba(255,255,255,.72);backdrop-filter:blur(8px);border:1px solid rgba(185,151,91,.45);border-radius:14px;padding:14px;margin-top:18px}
+.cover-overlay{position:absolute;inset:0;z-index:1;background:rgba(247,243,236,.18)}
+.cover-frame{position:relative;z-index:2;width:calc(100% - 36px);height:min(84svh,720px);border-radius:28px;overflow:hidden;border:1px solid rgba(185,151,91,.65);box-shadow:0 24px 60px rgba(59,51,42,.30)}
+.cover-frame>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 18%}
+.cover-frame::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(255,255,255,0) 38%,rgba(247,243,236,.55) 62%,rgba(247,243,236,.96) 82%,rgba(247,243,236,.98) 100%)}
+.cover-isi{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:0 18px 18px;text-align:center}
+.cover-isi .monogram{width:54px;height:54px;font-size:16px;margin-bottom:8px}
+.cover-isi .top{font-size:9px;letter-spacing:3px;color:#6B5D4F}
+.cover-isi h1{font-family:'Pinyon Script',cursive;font-size:44px;line-height:1.05;font-weight:400;color:#3B332A;margin:4px 0 2px}
+.cover-isi .date{font-size:9px;letter-spacing:2px;color:#6B5D4F}
+.cover-card{background:rgba(255,255,255,.72);backdrop-filter:blur(8px);border:1px solid rgba(185,151,91,.45);border-radius:14px;padding:10px;margin-top:12px}
 .cover-card b{font-size:16px;color:#3B332A}
 .cover-card p{font-size:11px;line-height:1.6;color:#6B5D4F;margin-top:6px}
-.cover-btn{background:#3B332A;color:#fff;border:none;border-radius:100px;padding:13px 28px;font-weight:700;font-size:13px;margin-top:14px;cursor:pointer;width:100%}
+.cover-btn{background:#3B332A;color:#fff;border:none;border-radius:100px;padding:12px 28px;font-weight:700;font-size:13px;margin-top:10px;cursor:pointer;width:100%}
 .main-bg{position:fixed;inset:0;left:50%;transform:translateX(-50%);width:100%;max-width:430px;height:100dvh;z-index:0;overflow:hidden;background:#F7F3EC}
 .main-bg video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;background:#F7F3EC;opacity:0;transition:opacity 1.2s ease}
 .main-bg video.ready{opacity:1}
@@ -123,13 +127,16 @@ input,select,textarea{width:100%;background:rgba(255,255,255,.85);border:1px sol
 <div id="cover">
 <video class="cover-video" autoplay muted loop playsinline preload="auto" oncanplay="this.classList.add('ready');this.play()"><source src="video-white.mp4" type="video/mp4"></video>
 <div class="cover-overlay"></div>
-<div class="cover-content">
-<div class="monogram anim-zoom d1">A & K</div>
-<p class="top anim-down d1">THE WEDDING OF</p>
-<h1 class="anim-up d2 float-slow">Aditya & Kirana</h1>
+<div class="cover-frame anim-zoom d1">
+<img src="cover-white.jpg">
+<div class="cover-isi">
+<div class="monogram anim-zoom d2">A & K</div>
+<p class="top anim-down d2">THE WEDDING OF</p>
+<h1 class="anim-up d3 float-slow">Aditya & Kirana</h1>
 <p class="date anim-fade d3">SABTU, 18 SEPTEMBER 2027</p>
 <div class="cover-card anim-zoom d4"><p style="font-size:10px;letter-spacing:2px">Yth. Bapak / Ibu / Saudara/i</p><b id="toNameCover">Tamu Undangan</b><p>Tanpa mengurangi rasa hormat, kami mengundang Bapak / Ibu / Saudara/i untuk hadir di acara pernikahan kami.</p></div>
 <button class="cover-btn anim-up d5" onclick="bukaUndangan()">BUKA UNDANGAN</button>
+</div>
 </div>
 </div>
 <div class="main-bg">
@@ -194,7 +201,7 @@ input,select,textarea{width:100%;background:rgba(255,255,255,.85);border:1px sol
 <div style="margin-top:16px;text-align:left"><p style="font-size:12px;font-weight:700;letter-spacing:1px;text-align:center">KONFIRMASI KIRIM KADO</p><input id="kadoNama" placeholder="Tuliskan Nama Anda" style="margin-top:10px"><input id="kadoNominal" placeholder="Nominal Kado"><input id="kadoRek" placeholder="Rekening / Alamat Tujuan"><button onclick="kirimKado()" style="width:100%;background:#3B332A;color:#fff;border:none;padding:13px;border-radius:100px;font-weight:700">KONFIRMASI VIA WHATSAPP</button></div>
 </div>
 <div class="penutup-slide">
-<img class="slide-foto" src="https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=900">
+<img class="slide-foto" src="cover-white.jpg">
 <img class="slide-foto" src="https://images.unsplash.com/photo-1519741497674-611481863552?w=900">
 <img class="slide-foto" src="https://images.unsplash.com/photo-1606800052052-a08af7148866?w=900">
 <img class="slide-foto" src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=900">
