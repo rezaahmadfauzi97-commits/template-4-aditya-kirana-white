@@ -63,12 +63,26 @@ a[href^="tel"]{color:#8A6D3B !important;text-decoration:none !important;-webkit-
 .mempelai .ig{display:inline-block;margin-top:14px;font-size:12px;font-weight:700;color:#8A6D3B;border:1px solid rgba(185,151,91,.7);border-radius:100px;padding:7px 18px;background:rgba(255,255,255,.5)}
 .love-row{display:flex;align-items:center;gap:16px;text-align:left;margin:36px 0}
 .love-row.balik{flex-direction:row-reverse;text-align:right}
-.love-row .foto{flex:0 0 46%}
+.love-row .foto{flex:0 0 46%;opacity:0;transform:translateX(-64px) rotate(-3deg) scale(.94);transition:all 1.5s cubic-bezier(.16,1,.3,1)}
+.love-row.balik .foto{transform:translateX(64px) rotate(3deg) scale(.94)}
+.love-row.show .foto{opacity:1;transform:translateX(0) rotate(0) scale(1)}
+.love-row .foto img{transform:scale(1.18);transition:transform 2.2s cubic-bezier(.16,1,.3,1)}
+.love-row.show .foto img{transform:scale(1)}
 .love-row .teks{flex:1}
+.love-row .teks>*{opacity:0;transform:translateY(30px);transition:all 1.2s cubic-bezier(.16,1,.3,1)}
+.love-row.show .teks>*{opacity:1;transform:translateY(0)}
+.love-row.show .teks>*:nth-child(1){transition-delay:.35s}
+.love-row.show .teks>*:nth-child(2){transition-delay:.6s}
+.love-row.show .teks>*:nth-child(3){transition-delay:.85s}
 .love-row .chapter{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:15px;color:#A98A56}
 .love-row h4{font-family:'Playfair Display',serif;font-size:21px;color:#3B332A;margin:4px 0 8px}
 .love-row p{font-size:12.5px;line-height:1.7;color:#5C5145}
-.mutiara{width:70%;height:34px;margin:0 auto;border-bottom:3px dotted rgba(185,151,91,.75);border-radius:50%}
+.mutiara{width:70%;height:34px;margin:0 auto;border-bottom:3px dotted rgba(185,151,91,.75);border-radius:50%;transform:scaleX(0);transition:transform 1.6s cubic-bezier(.16,1,.3,1)}
+.mutiara.show{transform:scaleX(1)}
+.selamanya{text-align:center;margin-top:44px}
+.selamanya .chapter{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:16px;color:#A98A56}
+.selamanya h4{font-family:'Pinyon Script',cursive;font-size:44px;font-weight:400;color:#3B332A;margin:6px 0}
+.selamanya p{font-size:13px;line-height:1.75;color:#5C5145;padding:0 8px}
 .kalender{margin:22px auto 6px;padding:22px 16px;border:1px solid rgba(185,151,91,.6);outline:4px dotted rgba(185,151,91,.4);outline-offset:4px;border-radius:18px;background:rgba(255,252,246,.5);backdrop-filter:blur(6px)}
 .kalender .bulan{font-family:'Pinyon Script',cursive;font-size:36px;color:#3B332A}
 .kal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-top:14px;font-size:12px;color:#5C5145}
@@ -103,21 +117,21 @@ input,select,textarea{width:100%;background:rgba(255,255,255,.7);border:1px soli
 .penutup p{font-size:13px;line-height:1.8;color:#5C5145}
 @keyframes dropDown{0%{opacity:0;transform:translateY(-36px);letter-spacing:10px}100%{opacity:1;transform:translateY(0);letter-spacing:3px}}
 @keyframes riseUp{0%{opacity:0;transform:translateY(52px)}100%{opacity:1;transform:translateY(0)}}
-@keyframes slideLeft{0%{opacity:0;transform:translateX(-52px)}100%{opacity:1;transform:translateX(0)}}
-@keyframes slideRight{0%{opacity:0;transform:translateX(52px)}100%{opacity:1;transform:translateX(0)}}
-@keyframes zoomIn{0%{opacity:0;transform:scale(.93) translateY(22px)}100%{opacity:1;transform:scale(1) translateY(0)}}
+@keyframes slideLeft{0%{opacity:0;transform:translateX(-64px) rotate(-2deg)}100%{opacity:1;transform:translateX(0) rotate(0)}}
+@keyframes slideRight{0%{opacity:0;transform:translateX(64px) rotate(2deg)}100%{opacity:1;transform:translateX(0) rotate(0)}}
+@keyframes zoomIn{0%{opacity:0;transform:scale(.9) translateY(26px)}100%{opacity:1;transform:scale(1) translateY(0)}}
 @keyframes fadeIn{0%{opacity:0}100%{opacity:1}}
 @keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 @keyframes lineGrow{from{width:0;opacity:0}to{width:50px;opacity:1}}
-.float-slow{animation:floatY 8s ease-in-out infinite}.line-grow{animation:lineGrow 3.5s cubic-bezier(.22,1,.36,1) both}
-.anim-down{animation:dropDown 5.2s cubic-bezier(.16,1,.3,1) both}.anim-up{animation:riseUp 5.2s cubic-bezier(.16,1,.3,1) both}.anim-zoom{animation:zoomIn 5.2s cubic-bezier(.16,1,.3,1) both}.anim-fade{animation:fadeIn 5.6s ease both}
-.d1{animation-delay:.6s}.d2{animation-delay:1.8s}.d3{animation-delay:3s}.d4{animation-delay:4.2s}.d5{animation-delay:5.4s}
-.a-fade{opacity:0}.a-fade.show{animation:fadeIn 5.6s cubic-bezier(.16,1,.3,1) both}
-.a-up{opacity:0}.a-up.show{animation:riseUp 5.2s cubic-bezier(.16,1,.3,1) both}
-.a-left{opacity:0}.a-left.show{animation:slideLeft 5.2s cubic-bezier(.16,1,.3,1) both}
-.a-right{opacity:0}.a-right.show{animation:slideRight 5.2s cubic-bezier(.16,1,.3,1) both}
-.a-zoom{opacity:0}.a-zoom.show{animation:zoomIn 5.2s cubic-bezier(.16,1,.3,1) both}
-.a-down{opacity:0}.a-down.show{animation:dropDown 5.2s cubic-bezier(.16,1,.3,1) both}
+.float-slow{animation:floatY 8s ease-in-out infinite}.line-grow{animation:lineGrow 2s cubic-bezier(.22,1,.36,1) both}
+.anim-down{animation:dropDown 1.8s cubic-bezier(.16,1,.3,1) both}.anim-up{animation:riseUp 1.8s cubic-bezier(.16,1,.3,1) both}.anim-zoom{animation:zoomIn 1.8s cubic-bezier(.16,1,.3,1) both}.anim-fade{animation:fadeIn 2s ease both}
+.d1{animation-delay:.4s}.d2{animation-delay:1s}.d3{animation-delay:1.7s}.d4{animation-delay:2.4s}.d5{animation-delay:3s}
+.a-fade{opacity:0}.a-fade.show{animation:fadeIn 1.8s cubic-bezier(.16,1,.3,1) both}
+.a-up{opacity:0}.a-up.show{animation:riseUp 1.6s cubic-bezier(.16,1,.3,1) both}
+.a-left{opacity:0}.a-left.show{animation:slideLeft 1.6s cubic-bezier(.16,1,.3,1) both}
+.a-right{opacity:0}.a-right.show{animation:slideRight 1.6s cubic-bezier(.16,1,.3,1) both}
+.a-zoom{opacity:0}.a-zoom.show{animation:zoomIn 1.6s cubic-bezier(.16,1,.3,1) both}
+.a-down{opacity:0}.a-down.show{animation:dropDown 1.6s cubic-bezier(.16,1,.3,1) both}
 </style>
 </head>
 <body class="locked">
@@ -173,19 +187,30 @@ input,select,textarea{width:100%;background:rgba(255,255,255,.7);border:1px soli
 <div class="section">
 <p class="small-label a-down">OUR JOURNEY</p>
 <h3 class="a-zoom">Love Story</h3>
-<div class="love-row a-left">
+<div class="love-row">
 <div class="foto"><div class="renda renda-arch"><img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=600"></div></div>
 <div class="teks"><p class="chapter">Chapter One</p><h4>Pertama Bertemu</h4><p>Duduk bersebelahan di acara teman, lalu ngobrol sampai kursi lain dirapikan.</p></div>
 </div>
 <div class="mutiara"></div>
-<div class="love-row balik a-right">
+<div class="love-row balik">
 <div class="foto"><div class="renda renda-arch"><img src="https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?w=600"></div></div>
 <div class="teks"><p class="chapter">Chapter Two</p><h4>Jatuh Cinta</h4><p>Jalan pelan, lagu yang sama, dan tawa kecil. Kami tahu ini orangnya.</p></div>
 </div>
 <div class="mutiara"></div>
-<div class="love-row a-left">
+<div class="love-row">
 <div class="foto"><div class="renda renda-arch"><img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=600"></div></div>
 <div class="teks"><p class="chapter">Chapter Three</p><h4>Lamaran</h4><p>Satu pertanyaan, tangan gemetar, dan jawaban "iya" tanpa ragu.</p></div>
+</div>
+<div class="mutiara"></div>
+<div class="love-row balik">
+<div class="foto"><div class="renda renda-arch"><img style="object-position:center 62%" src="cover-white.jpg"></div></div>
+<div class="teks"><p class="chapter">Chapter Four</p><h4>Menuju Selamanya</h4><p>Bukan akhir cerita, ini awalnya. Sabtu, 18 September 2027, kami mengucap janji untuk selamanya.</p></div>
+</div>
+<div class="selamanya a-up">
+<div class="ornamen">✦ ✦ ✦</div>
+<p class="chapter">And so, the adventure begins</p>
+<h4 class="float-slow">Aditya & Kirana</h4>
+<p>Dari pertemuan pertama sampai hari ini, setiap bab selalu membawaku kembali padamu. Selamanya dimulai dari sini.</p>
 </div>
 </div>
 <div class="section">
@@ -264,7 +289,7 @@ input,select,textarea{width:100%;background:rgba(255,255,255,.7);border:1px soli
 </div>
 <script>
 let playing=false;let obs;
-function startObserver(){if(obs)obs.disconnect();obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting && e.intersectionRatio>=0.4){e.target.classList.add('show');obs.unobserve(e.target)}})},{threshold:[0.4],rootMargin:'0px 0px -20% 0px'});document.querySelectorAll('.a-fade,.a-up,.a-left,.a-right,.a-zoom,.a-down').forEach(e=>{if(!e.classList.contains('show'))obs.observe(e)});}
+function startObserver(){if(obs)obs.disconnect();obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting && e.intersectionRatio>=0.25){e.target.classList.add('show');obs.unobserve(e.target)}})},{threshold:[0.25],rootMargin:'0px 0px -10% 0px'});document.querySelectorAll('.a-fade,.a-up,.a-left,.a-right,.a-zoom,.a-down,.love-row,.mutiara').forEach(e=>{if(!e.classList.contains('show'))obs.observe(e)});}
 function bukaUndangan(){document.getElementById('cover').classList.add('hide');document.body.classList.remove('locked');window.scrollTo(0,0);const a=document.getElementById('lagu');a.play().catch(()=>{});document.getElementById('musicBtn').innerText='⏸️';playing=true;setTimeout(startObserver,900);}
 function copyGift(t,n){navigator.clipboard.writeText(t).then(()=>alert(n+' udah ke-copy!')).catch(()=>alert(t))}
 function kirimRSVP(){let n=document.getElementById('nama').value.trim()||'Tamu';let u=document.getElementById('ucapan').value.trim();if(!u){alert('Isi ucapan dulu ya!');return}let list=document.getElementById('wishList');let d=document.createElement('div');d.className='wish';d.innerHTML='<b>'+n+'</b><small> • Baru aja</small><p>'+u.replace(/</g,'&lt;')+'</p>';list.prepend(d);let c=document.getElementById('wishCount');c.innerText=parseInt(c.innerText)+1;alert('Makasih '+n+'! Udah ke kirim');document.getElementById('nama').value='';document.getElementById('ucapan').value='';}
