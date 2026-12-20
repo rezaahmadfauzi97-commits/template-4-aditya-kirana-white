@@ -63,21 +63,21 @@ a[href^="tel"]{color:#8A6D3B !important;text-decoration:none !important;-webkit-
 .mempelai .ig{display:inline-block;margin-top:14px;font-size:12px;font-weight:700;color:#8A6D3B;border:1px solid rgba(185,151,91,.7);border-radius:100px;padding:7px 18px;background:rgba(255,255,255,.5)}
 .love-row{display:flex;align-items:center;gap:16px;text-align:left;margin:36px 0}
 .love-row.balik{flex-direction:row-reverse;text-align:right}
-.love-row .foto{flex:0 0 46%;opacity:0;transform:translateX(-64px) rotate(-3deg) scale(.94);transition:all 1.5s cubic-bezier(.16,1,.3,1)}
+.love-row .foto{flex:0 0 46%;opacity:0;transform:translateX(-64px) rotate(-3deg) scale(.94);transition:all 2.6s cubic-bezier(.16,1,.3,1)}
 .love-row.balik .foto{transform:translateX(64px) rotate(3deg) scale(.94)}
 .love-row.show .foto{opacity:1;transform:translateX(0) rotate(0) scale(1)}
-.love-row .foto img{transform:scale(1.18);transition:transform 2.2s cubic-bezier(.16,1,.3,1)}
+.love-row .foto img{transform:scale(1.18);transition:transform 3.6s cubic-bezier(.16,1,.3,1)}
 .love-row.show .foto img{transform:scale(1)}
 .love-row .teks{flex:1}
-.love-row .teks>*{opacity:0;transform:translateY(30px);transition:all 1.2s cubic-bezier(.16,1,.3,1)}
+.love-row .teks>*{opacity:0;transform:translateY(30px);transition:all 2s cubic-bezier(.16,1,.3,1)}
 .love-row.show .teks>*{opacity:1;transform:translateY(0)}
-.love-row.show .teks>*:nth-child(1){transition-delay:.35s}
-.love-row.show .teks>*:nth-child(2){transition-delay:.6s}
-.love-row.show .teks>*:nth-child(3){transition-delay:.85s}
+.love-row.show .teks>*:nth-child(1){transition-delay:.6s}
+.love-row.show .teks>*:nth-child(2){transition-delay:1s}
+.love-row.show .teks>*:nth-child(3){transition-delay:1.4s}
 .love-row .chapter{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:15px;color:#A98A56}
 .love-row h4{font-family:'Playfair Display',serif;font-size:21px;color:#3B332A;margin:4px 0 8px}
 .love-row p{font-size:12.5px;line-height:1.7;color:#5C5145}
-.mutiara{width:70%;height:34px;margin:0 auto;border-bottom:3px dotted rgba(185,151,91,.75);border-radius:50%;transform:scaleX(0);transition:transform 1.6s cubic-bezier(.16,1,.3,1)}
+.mutiara{width:70%;height:34px;margin:0 auto;border-bottom:3px dotted rgba(185,151,91,.75);border-radius:50%;transform:scaleX(0);transition:transform 2.6s cubic-bezier(.16,1,.3,1)}
 .mutiara.show{transform:scaleX(1)}
 .selamanya{text-align:center;margin-top:44px}
 .selamanya .chapter{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:16px;color:#A98A56}
@@ -123,15 +123,15 @@ input,select,textarea{width:100%;background:rgba(255,255,255,.7);border:1px soli
 @keyframes fadeIn{0%{opacity:0}100%{opacity:1}}
 @keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 @keyframes lineGrow{from{width:0;opacity:0}to{width:50px;opacity:1}}
-.float-slow{animation:floatY 8s ease-in-out infinite}.line-grow{animation:lineGrow 2s cubic-bezier(.22,1,.36,1) both}
-.anim-down{animation:dropDown 1.8s cubic-bezier(.16,1,.3,1) both}.anim-up{animation:riseUp 1.8s cubic-bezier(.16,1,.3,1) both}.anim-zoom{animation:zoomIn 1.8s cubic-bezier(.16,1,.3,1) both}.anim-fade{animation:fadeIn 2s ease both}
-.d1{animation-delay:.4s}.d2{animation-delay:1s}.d3{animation-delay:1.7s}.d4{animation-delay:2.4s}.d5{animation-delay:3s}
-.a-fade{opacity:0}.a-fade.show{animation:fadeIn 1.8s cubic-bezier(.16,1,.3,1) both}
-.a-up{opacity:0}.a-up.show{animation:riseUp 1.6s cubic-bezier(.16,1,.3,1) both}
-.a-left{opacity:0}.a-left.show{animation:slideLeft 1.6s cubic-bezier(.16,1,.3,1) both}
-.a-right{opacity:0}.a-right.show{animation:slideRight 1.6s cubic-bezier(.16,1,.3,1) both}
-.a-zoom{opacity:0}.a-zoom.show{animation:zoomIn 1.6s cubic-bezier(.16,1,.3,1) both}
-.a-down{opacity:0}.a-down.show{animation:dropDown 1.6s cubic-bezier(.16,1,.3,1) both}
+.float-slow{animation:floatY 8s ease-in-out infinite}.line-grow{animation:lineGrow 3s cubic-bezier(.22,1,.36,1) both}
+.anim-down{animation:dropDown 2.8s cubic-bezier(.16,1,.3,1) both}.anim-up{animation:riseUp 2.8s cubic-bezier(.16,1,.3,1) both}.anim-zoom{animation:zoomIn 2.8s cubic-bezier(.16,1,.3,1) both}.anim-fade{animation:fadeIn 3s ease both}
+.d1{animation-delay:.6s}.d2{animation-delay:1.5s}.d3{animation-delay:2.5s}.d4{animation-delay:3.5s}.d5{animation-delay:4.4s}
+.a-fade{opacity:0}.a-fade.show{animation:fadeIn 2.8s cubic-bezier(.16,1,.3,1) both}
+.a-up{opacity:0}.a-up.show{animation:riseUp 2.8s cubic-bezier(.16,1,.3,1) both}
+.a-left{opacity:0}.a-left.show{animation:slideLeft 2.8s cubic-bezier(.16,1,.3,1) both}
+.a-right{opacity:0}.a-right.show{animation:slideRight 2.8s cubic-bezier(.16,1,.3,1) both}
+.a-zoom{opacity:0}.a-zoom.show{animation:zoomIn 2.8s cubic-bezier(.16,1,.3,1) both}
+.a-down{opacity:0}.a-down.show{animation:dropDown 2.8s cubic-bezier(.16,1,.3,1) both}
 </style>
 </head>
 <body class="locked">
