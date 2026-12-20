@@ -42,64 +42,65 @@ a[href^="tel"]{color:#8A6D3B !important;text-decoration:none !important;-webkit-
 .main-bg{position:fixed;inset:0;left:50%;transform:translateX(-50%);width:100%;max-width:430px;height:100dvh;z-index:0;overflow:hidden;background:#F7F3EC}
 .main-bg video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;background:#F7F3EC;opacity:0;transition:opacity 1.2s ease}
 .main-bg video.ready{opacity:1}
-.main-bg .main-overlay{position:absolute;inset:0;background:rgba(247,243,236,.62)}
+.main-bg .main-overlay{position:absolute;inset:0;background:rgba(247,243,236,.58)}
 .main-wrap{position:relative;z-index:1}
-.opening{min-height:100svh;display:flex;align-items:flex-end;justify-content:center;padding:0 24px 40px;text-align:center}
-.opening h2{font-family:'Pinyon Script',cursive;font-size:54px;color:#3B332A;line-height:1.05;font-weight:400}
-.section{padding:32px 22px;text-align:center}
-.section h3{font-family:'Playfair Display',serif;font-size:28px;font-weight:500;color:#3B332A}
+.section{padding:44px 24px;text-align:center}
+.section h3{font-family:'Pinyon Script',cursive;font-size:46px;font-weight:400;color:#3B332A;line-height:1.1}
 .section p{font-size:13px;line-height:1.7;color:#5C5145}
-.couple-full{position:relative;width:100%;height:480px;overflow:hidden}
-.couple-full img{width:100%;height:100%;object-fit:cover;display:block}
-.couple-full .grad{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(255,255,255,.05) 0%,rgba(255,255,255,0) 40%,rgba(247,243,236,.88) 85%,rgba(247,243,236,.97) 100%)}
-.couple-full .info{position:absolute;left:0;right:0;bottom:0;padding:22px;text-align:left;z-index:2}
-.couple-full .info .label{font-size:10px;letter-spacing:3px;color:#A98A56;font-weight:700}
-.couple-full .info .name{font-family:'Pinyon Script',cursive;font-size:44px;color:#3B332A;margin:4px 0;line-height:1.05}
-.couple-full .info .parent{font-size:12px;line-height:1.6;color:#5C5145}
-.couple-full .info .ig{display:inline-block;background:#3B332A;color:#fff;font-size:11px;font-weight:700;padding:6px 14px;border-radius:100px;margin-top:10px}
-.love-wrap{padding:40px 22px;text-align:center}
-.love-item{margin:28px 0;position:relative}
-.love-item img{width:100%;height:300px;object-fit:cover;border-radius:16px;display:block;border:1px solid rgba(185,151,91,.4);background:#fff}
-.love-card{background:rgba(255,255,255,.82);border:1px solid rgba(185,151,91,.45);border-radius:16px;padding:18px;margin:-34px 14px 0;position:relative;z-index:2;backdrop-filter:blur(6px);text-align:left}
-.love-card .year{font-size:10px;letter-spacing:3px;color:#A98A56;font-weight:700}
-.love-card h4{font-family:'Playfair Display',serif;font-size:22px;color:#3B332A;margin:6px 0}
-.love-card p{font-size:13px;line-height:1.7;color:#5C5145}
-.love-line{width:1px;height:44px;background:linear-gradient(to bottom,#B9975B,transparent);margin:0 auto}
-.save-box h3{font-family:'Playfair Display',serif;font-size:30px;color:#3B332A}
-.save-box .desc{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:16px;line-height:1.6;color:#5C5145;margin:14px 0}
-.save-count{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:16px 0}
-.save-count div{border:1px solid rgba(185,151,91,.5);border-radius:12px;padding:12px 0;background:rgba(255,255,255,.75);backdrop-filter:blur(4px)}
+.renda{position:relative;display:inline-block;padding:10px;border:1.5px solid rgba(185,151,91,.85);outline:5px dotted rgba(185,151,91,.55);outline-offset:5px;background:rgba(255,252,246,.35);backdrop-filter:blur(3px)}
+.renda img{display:block;width:100%;height:100%;object-fit:cover}
+.renda-oval{width:250px;height:330px;border-radius:50%}
+.renda-oval img{border-radius:50%}
+.renda-arch{width:100%;height:240px;border-radius:120px 120px 18px 18px}
+.renda-arch img{border-radius:112px 112px 12px 12px}
+.ornamen{font-size:15px;letter-spacing:6px;color:#B9975B;margin:14px 0}
+.opening{min-height:100svh;display:flex;align-items:center;justify-content:center;padding:56px 24px;text-align:center}
+.opening h2{font-family:'Pinyon Script',cursive;font-size:52px;color:#3B332A;line-height:1.1;font-weight:400;margin-top:10px}
+.ayat{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:17px;line-height:1.65;color:#3B332A;margin-top:22px;padding:20px 18px;border:1px solid rgba(185,151,91,.55);outline:4px dotted rgba(185,151,91,.4);outline-offset:4px;border-radius:18px;background:rgba(255,252,246,.45);backdrop-filter:blur(5px)}
+.mempelai{padding:52px 24px;text-align:center}
+.mempelai .nama{font-family:'Pinyon Script',cursive;font-size:42px;line-height:1.15;color:#3B332A;margin-top:24px}
+.mempelai .ortu{font-size:13px;line-height:1.75;color:#5C5145;margin-top:10px}
+.mempelai .ig{display:inline-block;margin-top:14px;font-size:12px;font-weight:700;color:#8A6D3B;border:1px solid rgba(185,151,91,.7);border-radius:100px;padding:7px 18px;background:rgba(255,255,255,.5)}
+.love-row{display:flex;align-items:center;gap:16px;text-align:left;margin:36px 0}
+.love-row.balik{flex-direction:row-reverse;text-align:right}
+.love-row .foto{flex:0 0 46%}
+.love-row .teks{flex:1}
+.love-row .chapter{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:15px;color:#A98A56}
+.love-row h4{font-family:'Playfair Display',serif;font-size:21px;color:#3B332A;margin:4px 0 8px}
+.love-row p{font-size:12.5px;line-height:1.7;color:#5C5145}
+.mutiara{width:70%;height:34px;margin:0 auto;border-bottom:3px dotted rgba(185,151,91,.75);border-radius:50%}
+.kalender{margin:22px auto 6px;padding:22px 16px;border:1px solid rgba(185,151,91,.6);outline:4px dotted rgba(185,151,91,.4);outline-offset:4px;border-radius:18px;background:rgba(255,252,246,.5);backdrop-filter:blur(6px)}
+.kalender .bulan{font-family:'Pinyon Script',cursive;font-size:36px;color:#3B332A}
+.kal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-top:14px;font-size:12px;color:#5C5145}
+.kal-grid .hari{font-size:10px;font-weight:700;letter-spacing:1px;color:#A98A56;padding-bottom:6px}
+.kal-grid span{padding:6px 0;border-radius:100px}
+.kal-grid .pilih{background:#3B332A;color:#fff;font-weight:700;box-shadow:0 0 0 3px rgba(185,151,91,.55)}
+.save-count{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:20px 0}
+.save-count div{border:1px solid rgba(185,151,91,.5);border-radius:12px;padding:12px 0;background:rgba(255,255,255,.6);backdrop-filter:blur(4px)}
 .save-count b{font-size:26px;display:block;color:#3B332A;line-height:1}
 .save-count span{font-size:10px;letter-spacing:1px;color:#A98A56}
-.event .label{font-size:10px;letter-spacing:3px;color:#A98A56;font-weight:700}
-.event .title{font-family:'Pinyon Script',cursive;font-size:48px;margin:4px 0;color:#3B332A;line-height:1.1}
-.event .date{font-size:12px;font-weight:700;letter-spacing:1px}
-.event .time{font-size:12px;color:#5C5145;margin-top:4px}
-.event .place{font-family:'Playfair Display',serif;font-size:17px;margin-top:10px;color:#3B332A}
-.event .addr{font-size:12px;line-height:1.6;color:#6B5D4F;margin-top:6px}
+.plakat{position:relative;margin:26px 0;padding:36px 22px 30px;border:1.5px solid rgba(185,151,91,.8);outline:4px dotted rgba(185,151,91,.4);outline-offset:5px;border-radius:90px 90px 24px 24px;background:rgba(255,252,246,.52);backdrop-filter:blur(7px)}
+.plakat .label{font-size:10px;letter-spacing:3px;color:#A98A56;font-weight:700}
+.plakat .title{font-family:'Pinyon Script',cursive;font-size:46px;margin:4px 0;color:#3B332A;line-height:1.1}
+.plakat .date{font-size:12px;font-weight:700;letter-spacing:1px}
+.plakat .time{font-size:12px;color:#5C5145;margin-top:4px}
+.plakat .place{font-family:'Playfair Display',serif;font-size:17px;margin-top:12px;color:#3B332A}
+.plakat .addr{font-size:12px;line-height:1.6;color:#6B5D4F;margin-top:6px}
 .dress .dots{display:flex;justify-content:center;gap:12px;margin:16px 0}
 .dress .dots span{width:34px;height:34px;border-radius:100px;border:1px solid #B9975B;display:block}
-.gallery{columns:2;column-gap:10px;padding:0 16px}
-.gallery img{width:100%;margin-bottom:10px;object-fit:cover;border-radius:10px;display:block}
-.gallery img:nth-child(odd){height:210px}
-.gallery img:nth-child(even){height:150px}
-input,select,textarea{width:100%;background:rgba(255,255,255,.85);border:1px solid rgba(185,151,91,.55);border-radius:12px;padding:12px;margin-bottom:10px;font-family:inherit;color:#3B332A;backdrop-filter:blur(4px)}
-.wish{background:rgba(255,255,255,.82);border:1px solid rgba(185,151,91,.45);border-radius:14px;padding:12px;margin-bottom:10px;text-align:left;backdrop-filter:blur(4px)}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:0 4px}
+.gallery img{width:100%;height:190px;object-fit:cover;display:block}
+.gallery img.lebar{grid-column:span 2;height:280px}
+input,select,textarea{width:100%;background:rgba(255,255,255,.7);border:1px solid rgba(185,151,91,.55);border-radius:12px;padding:12px;margin-bottom:10px;font-family:inherit;color:#3B332A;backdrop-filter:blur(4px)}
+.wish{background:rgba(255,255,255,.68);border:1px solid rgba(185,151,91,.45);border-radius:14px;padding:12px;margin-bottom:10px;text-align:left;backdrop-filter:blur(4px)}
 .wish b{font-size:13px;color:#3B332A}.wish p{font-size:13px;line-height:1.5;margin-top:4px;color:#5C5145}.wish small{font-size:11px;color:#A98A56}
-.gift-card{background:rgba(255,255,255,.82);border:1px solid rgba(185,151,91,.5);border-radius:16px;padding:16px;margin-bottom:12px;text-align:center;backdrop-filter:blur(4px)}
+.gift-card{background:rgba(255,255,255,.68);border:1px solid rgba(185,151,91,.5);border-radius:16px;padding:16px;margin-bottom:12px;text-align:center;backdrop-filter:blur(4px)}
 .gift-card b{font-size:15px;color:#3B332A}.gift-card p{font-size:13px;line-height:1.6;color:#5C5145;margin:6px 0}
 .copy-btn{background:#3B332A;color:#fff;border:none;padding:10px 18px;border-radius:100px;font-weight:700;font-size:12px;cursor:pointer;width:100%;margin-top:8px}
 .music{position:fixed;right:14px;bottom:20px;z-index:998;width:46px;height:46px;border-radius:100px;background:#3B332A;color:#fff;border:1px solid #B9975B;font-size:18px;cursor:pointer}
-.penutup-slide{position:relative;overflow:hidden;min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:70px 24px 80px}
-.penutup-slide .slide-foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;opacity:0;animation:slideGanti 8s linear infinite}
-.penutup-slide .slide-foto:nth-child(2){animation-delay:2s}
-.penutup-slide .slide-foto:nth-child(3){animation-delay:4s}
-.penutup-slide .slide-foto:nth-child(4){animation-delay:6s}
-@keyframes slideGanti{0%{opacity:0}6%{opacity:1}25%{opacity:1}31%{opacity:0}100%{opacity:0}}
-.penutup-slide::after{content:'';position:absolute;inset:0;background:linear-gradient(rgba(247,243,236,.62),rgba(247,243,236,.85));z-index:1}
-.penutup-isi{position:relative;z-index:2;width:100%}
-.penutup-isi h3{font-family:'Pinyon Script',cursive;font-size:52px;font-weight:400;line-height:1.1;color:#3B332A}
-.penutup-isi p{font-size:13px;line-height:1.8;color:#5C5145}
+.penutup{padding:70px 28px 80px;text-align:center}
+.penutup h3{font-family:'Pinyon Script',cursive;font-size:50px;font-weight:400;line-height:1.15;color:#3B332A}
+.penutup p{font-size:13px;line-height:1.8;color:#5C5145}
 @keyframes dropDown{0%{opacity:0;transform:translateY(-36px);letter-spacing:10px}100%{opacity:1;transform:translateY(0);letter-spacing:3px}}
 @keyframes riseUp{0%{opacity:0;transform:translateY(52px)}100%{opacity:1;transform:translateY(0)}}
 @keyframes slideLeft{0%{opacity:0;transform:translateX(-52px)}100%{opacity:1;transform:translateX(0)}}
@@ -145,74 +146,120 @@ input,select,textarea{width:100%;background:rgba(255,255,255,.85);border:1px sol
 </div>
 <div class="main-wrap">
 <div class="opening"><div style="width:100%">
-<div class="monogram a-zoom">A & K</div>
 <p class="small-label a-down">THE WEDDING OF</p>
-<h2 class="a-zoom float-slow" style="margin-top:8px">Aditya & Kirana</h2>
-<div class="divider line-grow"></div>
-<p class="a-fade" style="font-size:10px;letter-spacing:2px;color:#6B5D4F">SABTU, 18 SEPTEMBER 2027</p>
-<p class="a-up" style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:19px;line-height:1.6;color:#3B332A;margin-top:22px">"Dan di antara tanda-tanda kebesaran-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang."</p>
-<p class="a-fade" style="font-size:11px;letter-spacing:2px;color:#A98A56;margin-top:12px">Q.S. Ar-Rum: 21</p>
-<div class="divider-light"></div>
-<p class="a-up" style="font-size:13px;line-height:1.7;color:#5C5145">Di bawah langit yang sama, dua hati akhirnya menemukan jalan pulang ke satu sama lain.</p>
+<div class="renda renda-oval a-zoom" style="margin-top:22px"><img style="object-position:center 62%" src="cover-white.jpg"></div>
+<h2 class="a-up float-slow">Aditya & Kirana</h2>
+<p class="a-fade" style="font-size:10px;letter-spacing:3px;color:#6B5D4F;margin-top:8px">SABTU, 18 SEPTEMBER 2027</p>
+<div class="ayat a-up">"Dan di antara tanda-tanda kebesaran-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang."<p style="font-size:11px;letter-spacing:2px;color:#A98A56;margin-top:12px;font-style:normal">Q.S. Ar-Rum: 21</p></div>
 </div></div>
-<div class="couple-full a-left"><img style="object-position:center 20%" src="https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=900"><div class="grad"></div><div class="info"><p class="label">THE BRIDE</p><div class="name">Kirana Ayu Lestari</div><p class="parent">Putri Pertama Dari<br>Bapak Bambang Lestari & Ibu Ratna Wulandari</p><span class="ig">@kirana.ayu</span></div></div>
-<div class="couple-full a-right"><img style="object-position:center 20%" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=900"><div class="grad"></div><div class="info"><p class="label">THE GROOM</p><div class="name">Aditya Prama Nugraha</div><p class="parent">Putra Kedua Dari<br>Bapak Hadi Nugraha & Ibu Dewi Anggraini</p><span class="ig">@aditya.prama</span></div></div>
-<div class="love-wrap">
-<p class="small-label a-down">LOVE STORY</p>
-<h3 class="a-zoom" style="font-family:'Playfair Display',serif;font-size:32px;margin-top:8px">Our Love Story</h3>
-<div class="love-item a-left"><img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=800"><div class="love-card"><p class="year">2022 • AWAL BERTEMU</p><h4>Pertemuan Pertama</h4><p>Berawal dari acara kantor yang membosankan, obrolan singkat di sudut ruangan berubah jadi percakapan yang tidak ingin kami akhiri.</p></div></div>
-<div class="love-line"></div>
-<div class="love-item a-right"><img src="https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?w=800"><div class="love-card"><p class="year">2024 • MENJALIN KASIH</p><h4>Tumbuh Bersama</h4><p>Kami belajar bahwa cinta bukan soal selalu sepakat, tapi soal tetap memilih orang yang sama, setiap hari.</p></div></div>
-<div class="love-line"></div>
-<div class="love-item a-zoom"><img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=800"><div class="love-card" style="text-align:center"><p class="year">2027 • PERNIKAHAN</p><h4>Selamanya Dimulai</h4><p>Dan kini, di bawah langit Bali, kami siap mengucap janji untuk selamanya.</p><p class="script" style="font-size:30px;color:#8A6D3B;margin-top:8px">Aditya & Kirana</p></div></div>
+<div class="section a-up" style="padding-bottom:0">
+<p class="small-label">ASSALAMU'ALAIKUM WR. WB.</p>
+<p style="margin-top:14px">Dengan memohon rahmat dan ridha Allah SWT, kami bermaksud menyelenggarakan pernikahan putra-putri kami:</p>
+</div>
+<div class="mempelai">
+<div class="renda renda-oval a-left"><img style="object-position:center 20%" src="https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=700"></div>
+<div class="nama a-up">Kirana Ayu Lestari</div>
+<p class="ortu a-fade">Putri Pertama Dari<br>Bapak Bambang Lestari<br>& Ibu Ratna Wulandari</p>
+<span class="ig a-zoom">◎ @kirana.ayu</span>
+<div class="ornamen a-fade">✦ ✦ ✦</div>
+<div class="script a-zoom" style="font-size:44px;color:#8A6D3B">&</div>
+</div>
+<div class="mempelai" style="padding-top:0">
+<div class="renda renda-oval a-right"><img style="object-position:center 20%" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=700"></div>
+<div class="nama a-up">Aditya Prama Nugraha</div>
+<p class="ortu a-fade">Putra Kedua Dari<br>Bapak Hadi Nugraha<br>& Ibu Dewi Anggraini</p>
+<span class="ig a-zoom">◎ @aditya.prama</span>
 </div>
 <div class="section">
-<div class="save-box a-down"><p class="small-label">SAVE THE DATE</p><h3 style="margin-top:8px">Save The Date</h3><p class="desc">"Pernikahan adalah ibadah, dan setiap ibadah itu bermakna ketika kita menjalaninya dengan penuh cinta dan keikhlasan."</p><div class="save-count"><div><b id="d">00</b><span>HARI</span></div><div><b id="h">00</b><span>JAM</span></div><div><b id="m">00</b><span>MENIT</span></div><div><b id="s">00</b><span>DETIK</span></div></div><a class="btn-gold" href="#" onclick="alert('Tanggal tersimpan!');return false">SIMPAN TANGGAL</a></div>
-<div class="divider-light"></div>
-<div class="event a-left"><p class="label">SAVE OUR DATE</p><div class="title">Akad Nikah</div><div class="date">SABTU, 18 SEPTEMBER 2027</div><div class="time">16.00 - 17.30 WITA</div><div class="place">THE SKY ROOFTOP, BALI</div><div class="addr">Jl. Pantai Suluban, Uluwatu, Kuta Selatan,<br>Kab. Badung, Bali 80361</div><a class="btn-outline" style="margin-top:14px" href="https://maps.google.com/?q=Uluwatu+Bali" target="_blank">GOOGLE MAPS</a></div>
-<div class="divider-light"></div>
-<div class="event a-right"><p class="label">SAVE OUR DATE</p><div class="title">Resepsi</div><div class="date">SABTU, 18 SEPTEMBER 2027</div><div class="time">18.30 - 21.00 WITA</div><div class="place">THE SKY ROOFTOP, BALI</div><div class="addr">Jl. Pantai Suluban, Uluwatu, Kuta Selatan,<br>Kab. Badung, Bali 80361</div><a class="btn-outline" style="margin-top:14px" href="https://maps.google.com/?q=Uluwatu+Bali" target="_blank">GOOGLE MAPS</a></div>
-<div class="divider-light"></div>
-<div class="dress a-up"><p class="small-label">DRESSCODE</p><h3 style="margin-top:8px">Dresscode</h3><p style="margin-top:8px">Kami sarankan tamu mengenakan warna-warna lembut berikut ini ya.</p><div class="dots"><span style="background:#FFFFFF"></span><span style="background:#E8DCC3"></span><span style="background:#B9975B"></span><span style="background:#A8B5A0"></span></div><p style="font-size:11px;letter-spacing:2px;color:#A98A56">PUTIH • KREM • EMAS • SAGE</p></div>
+<p class="small-label a-down">OUR JOURNEY</p>
+<h3 class="a-zoom">Love Story</h3>
+<div class="love-row a-left">
+<div class="foto"><div class="renda renda-arch"><img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=600"></div></div>
+<div class="teks"><p class="chapter">Chapter One</p><h4>Pertama Bertemu</h4><p>Duduk bersebelahan di acara teman, lalu ngobrol sampai kursi lain dirapikan.</p></div>
 </div>
-<div class="section a-up"><p class="small-label">OUR MOMENT</p><h3 style="margin-top:8px">Our Moment</h3><p style="margin-top:8px">"It was created to fill your time, and I use all the time in my life to love you."</p></div>
+<div class="mutiara"></div>
+<div class="love-row balik a-right">
+<div class="foto"><div class="renda renda-arch"><img src="https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?w=600"></div></div>
+<div class="teks"><p class="chapter">Chapter Two</p><h4>Jatuh Cinta</h4><p>Jalan pelan, lagu yang sama, dan tawa kecil. Kami tahu ini orangnya.</p></div>
+</div>
+<div class="mutiara"></div>
+<div class="love-row a-left">
+<div class="foto"><div class="renda renda-arch"><img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=600"></div></div>
+<div class="teks"><p class="chapter">Chapter Three</p><h4>Lamaran</h4><p>Satu pertanyaan, tangan gemetar, dan jawaban "iya" tanpa ragu.</p></div>
+</div>
+</div>
+<div class="section">
+<p class="small-label a-down">SAVE THE DATE</p>
+<h3 class="a-zoom">Save The Date</h3>
+<div class="kalender a-up">
+<div class="bulan">September 2027</div>
+<div class="kal-grid">
+<span class="hari">SEN</span><span class="hari">SEL</span><span class="hari">RAB</span><span class="hari">KAM</span><span class="hari">JUM</span><span class="hari">SAB</span><span class="hari">MIN</span>
+<span></span><span></span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span>
+<span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span>
+<span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span class="pilih">18</span><span>19</span>
+<span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span>
+<span>27</span><span>28</span><span>29</span><span>30</span><span></span><span></span><span></span>
+</div>
+</div>
+<div class="save-count a-up"><div><b id="d">00</b><span>HARI</span></div><div><b id="h">00</b><span>JAM</span></div><div><b id="m">00</b><span>MENIT</span></div><div><b id="s">00</b><span>DETIK</span></div></div>
+<a class="btn-gold a-zoom" href="#" onclick="alert('Tanggal tersimpan!');return false">SIMPAN TANGGAL</a>
+</div>
+<div class="section" style="padding-top:0">
+<p class="small-label a-down">DETAIL ACARA</p>
+<h3 class="a-zoom">Detail Acara</h3>
+<div class="plakat a-left">
+<p class="label">✦ AKAD NIKAH ✦</p>
+<div class="title">Akad Nikah</div>
+<div class="date">SABTU, 18 SEPTEMBER 2027</div>
+<div class="time">16.00 - 17.30 WITA</div>
+<div class="place">THE SKY ROOFTOP, BALI</div>
+<div class="addr">Jl. Pantai Suluban, Uluwatu, Kuta Selatan,<br>Kab. Badung, Bali 80361</div>
+<a class="btn-outline" style="margin-top:16px" href="https://maps.google.com/?q=Uluwatu+Bali" target="_blank">LIHAT LOKASI</a>
+</div>
+<div class="plakat a-right">
+<p class="label">✦ RESEPSI ✦</p>
+<div class="title">Resepsi</div>
+<div class="date">SABTU, 18 SEPTEMBER 2027</div>
+<div class="time">18.30 - 21.00 WITA</div>
+<div class="place">THE SKY ROOFTOP, BALI</div>
+<div class="addr">Jl. Pantai Suluban, Uluwatu, Kuta Selatan,<br>Kab. Badung, Bali 80361</div>
+<a class="btn-outline" style="margin-top:16px" href="https://maps.google.com/?q=Uluwatu+Bali" target="_blank">LIHAT LOKASI</a>
+</div>
+<div class="dress a-up" style="margin-top:36px"><p class="small-label">DRESSCODE</p><h3 style="font-size:38px;margin-top:6px">Dresscode</h3><p style="margin-top:8px">Kami sarankan tamu mengenakan warna-warna lembut berikut ini ya.</p><div class="dots"><span style="background:#FFFFFF"></span><span style="background:#E8DCC3"></span><span style="background:#B9975B"></span><span style="background:#A8B5A0"></span></div><p style="font-size:11px;letter-spacing:2px;color:#A98A56">PUTIH • KREM • EMAS • SAGE</p></div>
+</div>
+<div class="section a-up" style="padding-bottom:20px"><p class="small-label">OUR MOMENT</p><h3>Our Gallery</h3></div>
 <div class="gallery a-zoom">
+<img class="lebar" src="cover-white.jpg" style="object-position:center 62%">
 <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600">
 <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=600">
 <img src="https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=600">
 <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?w=600">
 <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=600">
 <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=600">
-<img src="https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?w=600">
-<img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?w=600">
 </div>
-<div class="section a-left"><p class="small-label">RSVP & WISHES</p><h3 style="margin-top:8px">RSVP & Wishes</h3><p style="margin-top:8px">Mohon konfirmasi kehadiran Bapak/Ibu/Saudara/i melalui form berikut.</p></div>
-<div class="a-up" style="padding:0 22px">
+<div class="section a-left" style="padding-bottom:16px"><p class="small-label">RSVP & WISHES</p><h3>RSVP & Wishes</h3><p style="margin-top:8px">Mohon konfirmasi kehadiran Bapak/Ibu/Saudara/i melalui form berikut.</p></div>
+<div class="a-up" style="padding:0 24px">
 <input id="nama" placeholder="Nama"><textarea id="ucapan" rows="3" placeholder="Ucapan"></textarea>
 <select id="hadir"><option value="hadir">Hadir - Konfirmasi Kehadiran</option><option value="ragu">InsyaAllah Hadir</option><option value="tidak">Maaf, Tidak Bisa Hadir</option></select>
 <button onclick="kirimRSVP()" style="width:100%;background:#3B332A;color:#fff;border:none;padding:14px;border-radius:100px;font-weight:700">KIRIM</button>
 <div style="margin-top:18px;text-align:left"><div id="wishList"><div class="wish"><b>Titi</b><small> • Baru aja</small><p>Selamat ya! Semoga langgeng!</p></div><div class="wish"><b>Koji</b><small> • Baru aja</small><p>Selamat menempuh hidup baru! Congrats!</p></div></div><p style="font-size:11px;text-align:center;margin-top:10px"><span id="wishCount">2</span> Ucapan Masuk</p></div>
 </div>
-<div class="section a-right"><p class="small-label">WEDDING GIFT</p><h3 style="margin-top:8px">Wedding Gift</h3><p style="margin-top:8px">Tanpa mengurangi rasa hormat bagi tamu yang ingin memberikan tanda kasih, kami menyediakan nomor rekening berikut.</p></div>
-<div class="a-up" style="padding:0 22px">
-<div class="gift-card"><b>Rekening Mempelai Wanita</b><p>BCA<br><b style="font-size:22px;color:#8A6D3B !important;-webkit-text-fill-color:#8A6D3B">123 456 7890</b><br>a.n Kirana Ayu Lestari</p><button class="copy-btn" onclick="copyGift('1234567890','Rek Kirana')">SALIN</button></div>
-<div class="gift-card"><b>Rekening Mempelai Pria</b><p>BCA<br><b style="font-size:22px;color:#8A6D3B !important;-webkit-text-fill-color:#8A6D3B">987 654 3210</b><br>a.n Aditya Prama Nugraha</p><button class="copy-btn" onclick="copyGift('9876543210','Rek Aditya')">SALIN</button></div>
-<div class="gift-card"><b>Kirim Hadiah Fisik</b><p>Jl. Pantai Suluban, Uluwatu,<br>Kuta Selatan, Bali 80361</p><button class="copy-btn" onclick="copyGift('Jl. Pantai Suluban, Uluwatu, Bali 80361','Alamat')">SALIN</button></div>
+<div class="section a-right" style="padding-bottom:16px"><p class="small-label">WEDDING GIFT</p><h3>Wedding Gift</h3><p style="margin-top:8px">Tanpa mengurangi rasa hormat bagi tamu yang ingin memberikan tanda kasih, kami menyediakan nomor rekening berikut.</p></div>
+<div class="a-up" style="padding:0 24px">
+<div class="gift-card"><b>Rekening Mempelai Wanita</b><p>BCA<br><b style="font-size:22px;color:#8A6D3B !important;-webkit-text-fill-color:#8A6D3B">123 456 7890</b><br>a.n Kirana Ayu Lestari</p><button class="copy-btn" onclick="copyGift('1234567890','Rek Kirana')">SALIN NO. REKENING</button></div>
+<div class="gift-card"><b>Rekening Mempelai Pria</b><p>BCA<br><b style="font-size:22px;color:#8A6D3B !important;-webkit-text-fill-color:#8A6D3B">987 654 3210</b><br>a.n Aditya Prama Nugraha</p><button class="copy-btn" onclick="copyGift('9876543210','Rek Aditya')">SALIN NO. REKENING</button></div>
+<div class="gift-card"><b>Kirim Kado</b><p>Jl. Pantai Suluban, Uluwatu,<br>Kuta Selatan, Bali 80361</p><button class="copy-btn" onclick="copyGift('Jl. Pantai Suluban, Uluwatu, Bali 80361','Alamat')">SALIN ALAMAT</button></div>
 <div style="margin-top:16px;text-align:left"><p style="font-size:12px;font-weight:700;letter-spacing:1px;text-align:center">KONFIRMASI KIRIM KADO</p><input id="kadoNama" placeholder="Tuliskan Nama Anda" style="margin-top:10px"><input id="kadoNominal" placeholder="Nominal Kado"><input id="kadoRek" placeholder="Rekening / Alamat Tujuan"><button onclick="kirimKado()" style="width:100%;background:#3B332A;color:#fff;border:none;padding:13px;border-radius:100px;font-weight:700">KONFIRMASI VIA WHATSAPP</button></div>
 </div>
-<div class="penutup-slide">
-<img class="slide-foto" src="cover-white.jpg">
-<img class="slide-foto" src="https://images.unsplash.com/photo-1519741497674-611481863552?w=900">
-<img class="slide-foto" src="https://images.unsplash.com/photo-1606800052052-a08af7148866?w=900">
-<img class="slide-foto" src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=900">
-<div class="penutup-isi a-up">
-<h3>Thank You For<br>Your Attendance</h3>
-<p style="margin-top:16px">Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak / Ibu / Saudara/i berkenan hadir dan memberikan doa restu kepada kedua mempelai.</p>
-<p class="script float-slow" style="font-size:42px;color:#3B332A;margin-top:18px">Aditya & Kirana</p>
-<p style="font-size:11px;letter-spacing:2px;color:#A98A56;margin-top:6px">#AdityaKiranaForever</p>
+<div class="penutup">
+<div class="renda renda-oval a-zoom" style="width:210px;height:280px"><img style="object-position:center 62%" src="cover-white.jpg"></div>
+<h3 class="a-up" style="margin-top:26px">Terima Kasih</h3>
+<p class="a-fade" style="margin-top:14px">Suatu kehormatan dan kebahagiaan bagi kami apabila Bapak / Ibu / Saudara/i berkenan hadir dan memberikan doa restu. Sampai jumpa di hari bahagia kami.</p>
+<p class="script float-slow a-up" style="font-size:42px;color:#3B332A;margin-top:18px">Aditya & Kirana</p>
+<p class="a-fade" style="font-size:11px;letter-spacing:2px;color:#A98A56;margin-top:6px">#AdityaKiranaForever</p>
 <div class="divider line-grow"></div>
 <p style="font-size:11px">Undangan Website by undangandigital.id</p>
-</div>
 </div>
 </div>
 <script>
