@@ -30,7 +30,7 @@ img,video{max-width:100%}
 a[href^="tel"]{color:#8A6D3B !important;text-decoration:none !important;-webkit-text-fill-color:#8A6D3B}
 #cover{position:fixed;inset:0;left:50%;transform:translateX(-50%);width:100%;max-width:430px;z-index:1000;overflow:hidden;display:flex;align-items:center;justify-content:center;transition:transform 1.8s cubic-bezier(.22,1,.36,1),opacity 1.8s ease;background:#F7F3EC}
 #cover.hide{transform:translateX(-50%) translateY(-100%);opacity:0;pointer-events:none}
-.cover-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:0;background:#F7F3EC;opacity:0;transition:opacity 1.2s ease}
+.cover-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:0;background:#F7F3EC;opacity:0;transition:opacity 1.2s ease;filter:saturate(1.25) contrast(1.08) brightness(.97)}
 .cover-video.ready{opacity:1}
 .cover-overlay{position:absolute;inset:0;z-index:1;background:linear-gradient(rgba(247,243,236,.5),rgba(247,243,236,.68))}
 .cover-content{position:relative;z-index:2;width:100%;padding:24px 30px;text-align:center}
@@ -44,9 +44,9 @@ a[href^="tel"]{color:#8A6D3B !important;text-decoration:none !important;-webkit-
 .cover-tamu b{display:block;font-size:18px;color:#3B332A;margin:4px 0 8px}
 .cover-btn{background:#3B332A;color:#fff;border:none;border-radius:100px;padding:13px 42px;font-weight:700;font-size:13px;letter-spacing:1px;margin-top:18px;cursor:pointer}
 .main-bg{position:fixed;inset:0;left:50%;transform:translateX(-50%);width:100%;max-width:430px;height:100dvh;z-index:0;overflow:hidden;background:#F7F3EC}
-.main-bg video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;background:#F7F3EC;opacity:0;transition:opacity 1.2s ease}
+.main-bg video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;background:#F7F3EC;opacity:0;transition:opacity 1.2s ease;filter:saturate(1.25) contrast(1.08) brightness(.97)}
 .main-bg video.ready{opacity:1}
-.main-bg .main-overlay{position:absolute;inset:0;background:rgba(247,243,236,.74)}
+.main-bg .main-overlay{position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(247,243,236,.82) 0%,rgba(247,243,236,.68) 55%,rgba(247,243,236,.38) 100%)}
 .main-wrap{position:relative;z-index:1}
 .section{padding:44px 24px;text-align:center}
 .section h3{font-family:'Pinyon Script',cursive;font-size:46px;font-weight:400;color:#3B332A;line-height:1.1}
@@ -302,7 +302,7 @@ input,select,textarea{width:100%;background:rgba(255,255,255,.75);border:1px sol
 <script>
 let playing=false;let obs;
 function startObserver(){if(obs)obs.disconnect();obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting && e.intersectionRatio>=0.15){e.target.classList.add('show');obs.unobserve(e.target)}})},{threshold:[0.15],rootMargin:'0px 0px -10% 0px'});document.querySelectorAll('.a-fade,.a-up,.a-left,.a-right,.a-zoom,.a-down,.love-row,.mutiara,.gallery').forEach(e=>{if(!e.classList.contains('show'))obs.observe(e)});}
-function bukaUndangan(){document.getElementById('cover').classList.add('hide');document.body.classList.remove('locked');window.scrollTo(0,0);const a=document.getElementById('lagu');a.play().catch(()=>{});document.getElementById('musicBtn').innerText='⏸️';playing=true;setTimeout(startObserver,900);}
+function bukaUndangan(){document.getElementById('cover').classList.add('hide');document.body.classList.remove('locked');window.scrollTo(0,0);const a=document.getElementById('lagu');a.play().catch(()=>{});document.getElementById('musicBtn').innerText='⏸️';playing=true;setTimeout(startObserver,300);}
 function copyGift(t,n){navigator.clipboard.writeText(t).then(()=>alert(n+' udah ke-copy!')).catch(()=>alert(t))}
 function kirimRSVP(){let n=document.getElementById('nama').value.trim()||'Tamu';let u=document.getElementById('ucapan').value.trim();if(!u){alert('Isi ucapan dulu ya!');return}let list=document.getElementById('wishList');let d=document.createElement('div');d.className='wish';d.innerHTML='<b>'+n.replace(/</g,'&lt;')+'</b><small> • Baru aja</small><p>'+u.replace(/</g,'&lt;')+'</p>';list.prepend(d);let c=document.getElementById('wishCount');c.innerText=parseInt(c.innerText)+1;alert('Makasih '+n+'! Udah ke kirim');document.getElementById('nama').value='';document.getElementById('ucapan').value='';}
 function kirimKado(){let n=document.getElementById('kadoNama').value.trim()||'Tamu';let nom=document.getElementById('kadoNominal').value.trim();let rek=document.getElementById('kadoRek').value.trim();let msg=encodeURIComponent('Halo! Saya '+n+' mau konfirmasi kirim kado. Nominal: '+nom+', Tujuan: '+rek);window.open('https://wa.me/6280000000000?text='+msg,'_blank');}
