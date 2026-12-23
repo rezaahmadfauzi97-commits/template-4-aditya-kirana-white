@@ -279,6 +279,7 @@ input,select,textarea{width:100%;background:rgba(255,255,255,.75);border:1px sol
 <div class="a-up" style="padding:0 24px">
 <input id="nama" placeholder="Nama"><textarea id="ucapan" rows="3" placeholder="Ucapan"></textarea>
 <select id="hadir"><option value="hadir">Hadir - Konfirmasi Kehadiran</option><option value="ragu">InsyaAllah Hadir</option><option value="tidak">Maaf, Tidak Bisa Hadir</option></select>
+<select id="jumlah"><option value="1">1 Orang</option><option value="2">2 Orang</option><option value="3">3 Orang</option><option value="4">4 Orang</option><option value="5">5 Orang</option></select>
 <button onclick="kirimRSVP()" style="width:100%;background:#3B332A;color:#fff;border:none;padding:14px;border-radius:100px;font-weight:700">KIRIM</button>
 <div style="margin-top:18px;text-align:left"><div id="wishList"><div class="wish"><b>Titi</b><small> • Baru aja</small><p>Selamat ya! Semoga langgeng!</p></div><div class="wish"><b>Koji</b><small> • Baru aja</small><p>Selamat menempuh hidup baru! Congrats!</p></div></div><p style="font-size:11px;text-align:center;margin-top:10px"><span id="wishCount">2</span> Ucapan Masuk</p></div>
 </div>
@@ -304,7 +305,47 @@ let playing=false;let obs;
 function startObserver(){if(obs)obs.disconnect();obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting && e.intersectionRatio>=0.15){e.target.classList.add('show');obs.unobserve(e.target)}})},{threshold:[0.15],rootMargin:'0px 0px -10% 0px'});document.querySelectorAll('.a-fade,.a-up,.a-left,.a-right,.a-zoom,.a-down,.love-row,.mutiara,.gallery').forEach(e=>{if(!e.classList.contains('show'))obs.observe(e)});}
 function bukaUndangan(){document.getElementById('cover').classList.add('hide');document.body.classList.remove('locked');window.scrollTo(0,0);const a=document.getElementById('lagu');a.play().catch(()=>{});document.getElementById('musicBtn').innerText='⏸️';playing=true;setTimeout(startObserver,300);}
 function copyGift(t,n){navigator.clipboard.writeText(t).then(()=>alert(n+' udah ke-copy!')).catch(()=>alert(t))}
-function kirimRSVP(){let n=document.getElementById('nama').value.trim()||'Tamu';let u=document.getElementById('ucapan').value.trim();if(!u){alert('Isi nama dan ucapan dulu ya');return}let list=document.getElementById('wishList');let d=document.createElement('div');d.className='wish';d.innerHTML='<b>'+n.replace(/</g,'&lt;')+'</b><small> • Baru aja</small><p>'+u.replace(/</g,'&lt;')+'</p>';list.prepend(d);let c=document.getElementById('wishCount');c.innerText=parseInt(c.innerText)+1;alert('Makasih '+n+'! Udah ke kirim');document.getElementById('nama').value='';document.getElementById('ucapan').value='';}
+const RSVP_URL='https://script.google.com/macros/s/AKfycbzgduNICFs_zMuH61Q0NpWl3uj9kvb29V99O5MBuTsq3B3_OFRAaXp9I0RcBA6DTFkz/exec';
+const SLUG='demo-bv04';
+const LABEL_HADIR={hadir:'Hadir',ragu:'InsyaAllah Hadir',tidak:'Tidak Bisa Hadir'};
+function tampilkanUcapan(n,h,j,p,prepend){
+  const list=document.getElementById('wishList');
+  const d=document.createElement('div');
+  d.className='wish';
+  d.innerHTML='<b></b><small></small><p></p>';
+  d.querySelector('b').textContent=n;
+  d.querySelector('small').textContent=' • '+(LABEL_HADIR[h]||h||'Baru aja')+(j?' • '+j+' Orang':'');
+  d.querySelector('p').textContent=p;
+  if(prepend)list.prepend(d);else list.append(d);
+}
+function hitungUcapan(){document.getElementById('wishCount').innerText=document.querySelectorAll('#wishList .wish').length}
+async function kirimRSVP(){
+  const n=document.getElementById('nama').value.trim()||'Tamu';
+  const u=document.getElementById('ucapan').value.trim();
+  const h=document.getElementById('hadir').value;
+  const j=document.getElementById('jumlah').value;
+  if(!u){alert('Isi nama dan ucapan dulu ya');return}
+  try{
+    await fetch(RSVP_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify({slug:SLUG,nama:n,hadir:LABEL_HADIR[h]||h,jumlah:j,pesan:u})});
+    tampilkanUcapan(n,h,j,u,true);
+    hitungUcapan();
+    alert('Makasih '+n+'! Udah ke kirim');
+    document.getElementById('nama').value='';
+    document.getElementById('ucapan').value='';
+  }catch(e){alert('Gagal terkirim, coba lagi ya')}
+}
+async function muatUcapan(){
+  try{
+    const r=await fetch(RSVP_URL+'?slug='+SLUG);
+    const j=await r.json();
+    if(j.ok&&j.data.length){
+      document.getElementById('wishList').innerHTML='';
+      j.data.forEach(x=>tampilkanUcapan(x.nama,x.hadir,x.jumlah,x.pesan,false));
+      hitungUcapan();
+    }
+  }catch(e){}
+}
+muatUcapan();
 function kirimKado(){let n=document.getElementById('kadoNama').value.trim()||'Tamu';let nom=document.getElementById('kadoNominal').value.trim();let rek=document.getElementById('kadoRek').value.trim();let msg=encodeURIComponent('Halo! Saya '+n+' mau konfirmasi kirim kado. Nominal: '+nom+', Tujuan: '+rek);window.open('https://wa.me/6280000000000?text='+msg,'_blank');}
 const p=new URLSearchParams(location.search);if(p.get('to')){let n=p.get('to');document.getElementById('toNameCover').innerText=n;document.getElementById('nama').value=n}
 const t=new Date('2027-09-18T16:00:00+08:00').getTime();
